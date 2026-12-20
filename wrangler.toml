@@ -1,0 +1,11 @@
+name = "han-jiangshan"
+main = "worker.js"
+compatibility_date = "2025-03-01"
+
+[build]
+command = "python3 tools/build.py"
+
+[[rules]]
+type = "Data"
+globs = ["**/*.bin"]
+fallthrough = true

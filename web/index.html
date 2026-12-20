@@ -1,0 +1,14 @@
+<!doctype html><html lang=zh-CN><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1,viewport-fit=cover"><title>山河弈 · 三国</title><link rel="stylesheet" href="retro74.css"><link rel="preload" href="earth75.webp" as="image">
+
+
+
+
+<div id=aimTop><b id=aimInfo></b><button onclick="restoreDraft(true)">返回选将</button></div>
+<header><div id=title>山河弈</div><button id=date onclick="toggleBar()" aria-label="日期与操作栏"></button><button id=playTime onclick="toggleTime()"><i aria-hidden=true></i><span>暂停</span></button><div id=count></div><div id=clock></div><button id=namesBtn onclick="toggleNames()">城名</button><button onclick="menu()">菜单</button></header>
+<div id=view><canvas id=surface></canvas><div id=map></div><canvas id=fx></canvas><button id=more onclick="toggleBar()" aria-label="操作栏">☰</button><div id=zoom><button aria-label="放大" onclick="zoomAt(1.3)">＋</button><button aria-label="缩小" onclick="zoomAt(.77)">−</button><button onclick="overview()">全图</button></div></div>
+<div id=aimBottom><span>已暂停 · 双指缩放</span><button onclick="zoomAt(.77)">－</button><button onclick="zoomAt(1.3)">＋</button><button onclick="overview()">全图</button></div><footer><button onclick="locate()">回城</button><button id=armyBtn onclick="units()">部队</button><div id=news onclick="reports()"></div><button onclick="cities()">城池</button><button onclick="heroes()">武将</button><button onclick="reports()">军报</button><button id=fs onclick="fullscreen()">全屏</button></footer>
+
+
+
+<dialog id=box></dialog><dialog id=battle></dialog><div id=notice></div>
+<script src="world75.js"></script></html>
